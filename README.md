@@ -1,16 +1,17 @@
-## Hi there 👋
+# Dean DiCarlo (Deano)
 
-<!--
-**DeanDiCarlo/DeanDiCarlo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student focusing on cybersecurity and practical hands-on learning.
 
-Here are some ideas to get you started:
+## Interests
+- Cybersecurity (blue team / red team fundamentals)
+- Networking and systems
+- Web application security
+- Automation with Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Portfolio
+- Cyber labs and writeups: (link)
+- Blue team SIEM mini-lab: (link)
+- Security tools: (link)
+
+## Contact
+- LinkedIn: www.linkedin.com/in/dean-dicarlo-ii
