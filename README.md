@@ -9,9 +9,7 @@ CS student focusing on cybersecurity and practical hands-on learning.
 - Automation with Python
 
 ## Portfolio
-- Cyber labs and writeups: (link)
-- Blue team SIEM mini-lab: (link)
-- Security tools: (link)
+- [`Cyber labs and writeups:`] (https://github.com/DeanDiCarlo/Cyber-Labs/)
 
 ## Contact
 - LinkedIn: www.linkedin.com/in/dean-dicarlo-ii
